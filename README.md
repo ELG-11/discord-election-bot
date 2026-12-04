@@ -14,4 +14,8 @@ Command	        Purpose
 
 HOW TO USE 
 type !config in any channels it will pull up this menu
-<img width="659" height="644" alt="image" src="https://github.com/user-attachments/assets/366393cc-5bc6-43ff-bf73-bcd88a50c805" />
+<img width="707" height="667" alt="image" src="https://github.com/user-attachments/assets/942ad409-adee-4138-8d19-3c1c1b3082e8" />
+
+PREVIEW OF DEBUG MENU
+<img width="793" height="1106" alt="image" src="https://github.com/user-attachments/assets/7a203ca0-cb3b-4d83-8426-3550480812e3" />
+
