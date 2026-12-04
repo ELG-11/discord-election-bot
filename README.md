@@ -1,4 +1,4 @@
-THIS IS THE ELECTION MAN REPOSITORY 
+#THIS IS THE ELECTION MAN REPOSITORY 
 
 this bot is made for server election for a new leader/owner it transfers roles effortlessly
 and has an override for none sever owners to config and send logs and has has useful tools
