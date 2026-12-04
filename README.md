@@ -17,5 +17,5 @@ type !config in any channels it will pull up this menu
 <img width="707" height="667" alt="image" src="https://github.com/user-attachments/assets/942ad409-adee-4138-8d19-3c1c1b3082e8" />
 
 PREVIEW OF DEBUG MENU
-<img width="793" height="1106" alt="image" src="https://github.com/user-attachments/assets/7a203ca0-cb3b-4d83-8426-3550480812e3" />
+<img width="747" height="990" alt="image" src="https://github.com/user-attachments/assets/3ee7abca-c067-403c-b5c6-16a68accae77" />
 
